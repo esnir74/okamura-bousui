@@ -8,13 +8,13 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-12">
           <div>
             <p className="font-serif text-white text-lg font-bold mb-2">
-              株式会社西防水
+              オカムラ防水工業
             </p>
             <p className="font-display text-xs tracking-widest uppercase text-white/40 mb-6">
-              Nishi Waterproofing
+              Okamura Waterproofing
             </p>
             <p className="text-sm leading-relaxed">
-              神奈川県横浜市港北区を拠点に、防水工事を通じて建物の劣化や漏水による事故を未然に防ぎます。
+              地元の埼玉で30余年。防水・水漏れ・雨漏りの工事を行っております。
             </p>
           </div>
 
@@ -51,22 +51,14 @@ export default function Footer() {
                 </a>
               </p>
               <p>
-                担当者直通：
-                <a
-                  href={`tel:${siteConfig.mobile}`}
-                  className="hover:text-accent transition-colors"
-                >
-                  {siteConfig.mobile}
-                </a>
+                営業電話お断り
               </p>
-              <p>営業時間：{siteConfig.hours}</p>
-              <p>定休日：{siteConfig.holiday}</p>
             </address>
           </div>
         </div>
 
         <div className="mt-12 pt-6 border-t border-white/10 text-center text-xs text-white/30">
-          Copyright &copy; 株式会社西防水, {new Date().getFullYear()} All Rights
+          Copyright &copy; オカムラ防水工業, {new Date().getFullYear()} All Rights
           Reserved.
         </div>
       </div>

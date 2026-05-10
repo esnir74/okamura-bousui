@@ -4,9 +4,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "株式会社西防水 | 防水工事なら神奈川県横浜市港北区の株式会社西防水へ",
+  title: "防水工事は「オカムラ防水工業」にお任せください│北葛飾郡松伏町",
   description:
-    "株式会社西防水は神奈川県横浜市港北区に事務所を構え、防水工事を請け負っております。神奈川県・東京都・埼玉県・千葉県にて戸建て住宅やマンションなどに対応しています。ただいま弊社では求人募集中です。",
+    "北葛飾郡松伏町にあります「オカムラ防水工業」では、地元の埼玉で30余年、防水・水漏れ・雨漏りの工事を行っております。",
 };
 
 export default function RootLayout({
